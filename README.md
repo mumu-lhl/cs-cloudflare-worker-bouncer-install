@@ -3,7 +3,7 @@
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/crowdsecurity/cs-cloudflare-worker-bouncer-install/tree/main)
 
 
-A web-based GUI for configuring and deploying the [CrowdSec Cloudflare Worker Bouncer](https://github.com/crowdsecurity/cs-cloudflare-worker-bouncer) in autonomous mode.
+A web-based GUI for configuring and deploying the [CrowdSec Cloudflare Worker Bouncer](https://github.com/crowdsecurity/cs-cloudflare-worker-bouncer) in autonomous mode
 
 ## Features
 
